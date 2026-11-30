@@ -14,6 +14,7 @@ const Ronzio = lazy(() => import('./pages/Ronzio'))
 const GinLane = lazy(() => import('./pages/GinLane'))
 const SendaArqAds = lazy(() => import('./pages/SendaArqAds'))
 const SendaAdsMes1 = lazy(() => import('./pages/SendaAdsMes1'))
+const BiggCampaigns = lazy(() => import('./pages/BiggCampaigns'))
 const SendaAdsPreviews = lazy(() => import('./pages/SendaAdsPreviews'))
 const TagMetaAgosto = lazy(() => import('./pages/TagMetaAgosto'))
 const TagAgostoCierre = lazy(() => import('./pages/TagAgostoCierre'))
@@ -171,6 +172,16 @@ export default function App() {
             whatLabel="Propuesta mensual"
           >
             <SendaArqAds />
+          </BudgetTemplate>
+        } />
+        <Route path="/budget/bigg-campaigns" element={
+          <BudgetTemplate
+            title="Bigg Campaigns — BIGG"
+            timeline="8 semanas · Arranque"
+            stack="bigg.fit + bigg.es · Seguimiento hasta el alta"
+            whatLabel="Propuesta"
+          >
+            <BiggCampaigns />
           </BudgetTemplate>
         } />
         <Route path="/budget/senda-ads-mes-1" element={
