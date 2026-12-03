@@ -20,9 +20,9 @@ const AREAS: { area: string; pct: number; color: string }[] = [
   { area: 'Consulta inmediata y despacho', pct: 18, color: '#e66065' },
   { area: 'Cobros con Mercado Pago', pct: 16, color: '#ec8186' },
   { area: 'Apps de iPhone y Android', pct: 14, color: '#f09ea2' },
-  { area: 'Emergencias', pct: 12, color: '#f5b5b8' },
-  { area: 'Farmacia', pct: 11, color: '#1f1f1f' },
-  { area: 'Videollamada, turnos y agenda', pct: 9, color: '#4a4a4a' },
+  { area: 'Videollamada, turnos y agenda', pct: 12, color: '#f5b5b8' },
+  { area: 'Emergencias', pct: 11, color: '#1f1f1f' },
+  { area: 'Farmacia', pct: 9, color: '#4a4a4a' },
   { area: 'Historia clínica, NutriPlan y BioVisor', pct: 6, color: '#717171' },
   { area: 'Registro y verificación de profesionales', pct: 5, color: '#969696' },
   { area: 'Receta electrónica', pct: 4, color: '#b4b4b4' },
@@ -203,7 +203,7 @@ export default function HealthierEstadoDiciembre() {
       <TwoColumnSection title="Esfuerzo por área" id="esfuerzo" withBar={false}>
         <p className="text-black/80 max-w-2xl">
           Cómo se repartió el trabajo entre septiembre y noviembre. La consulta inmediata y los cobros
-          concentraron la mayor parte, seguidos por las apps y los servicios de emergencias y farmacia.
+          concentraron la mayor parte, seguidos por las apps y la videollamada con turnos y agenda.
         </p>
         <Torta />
       </TwoColumnSection>
