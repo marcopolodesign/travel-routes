@@ -34,6 +34,7 @@ const PacerAvances = lazy(() => import('./pages/PacerAvances'))
 const KiwellWearable = lazy(() => import('./pages/KiwellWearable'))
 const HealthierAvancesOctubre = lazy(() => import('./pages/HealthierAvancesOctubre'))
 const HealthierAvancesNoviembre = lazy(() => import('./pages/HealthierAvancesNoviembre'))
+const HealthierEstadoDiciembre = lazy(() => import('./pages/HealthierEstadoDiciembre'))
 const Sala = lazy(() => import('./pages/Sala'))
 const SalaPrivacidad = lazy(() => import('./pages/SalaPrivacidad'))
 
@@ -303,6 +304,16 @@ export default function App() {
             whatLabel="Informe de avance"
           >
             <HealthierAvancesOctubre />
+          </BudgetTemplate>
+        } />
+        <Route path="/budget/healthier-estado-diciembre" element={
+          <BudgetTemplate
+            title="Estado del proyecto — Healthier"
+            timeline="Marzo a diciembre de 2026"
+            stack="Plataforma web · App iPhone y Android · Super admin"
+            whatLabel="Estado y continuidad"
+          >
+            <HealthierEstadoDiciembre />
           </BudgetTemplate>
         } />
         <Route path="/budget/healthier-avances-29-oct-12-nov" element={
