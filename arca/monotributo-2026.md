@@ -78,6 +78,41 @@ con la vigente, los $19.008.316,81 de 2026 quedan dentro de **Cat C** (tope $24.
 
 ---
 
+## Situación al 04/12/2026
+
+| Comp | Fecha | Receptor | Importe | Acumulado 2026 |
+|---|---|---|---|---|
+| Facturado al 19/11 | | | | $25.945.048,88 |
+| 0003-00000013 | 04/12 | ÑAKO S.R.L. (30-71702830-5) — BIGG noviembre: (658.627,86 + 1.900.000) × 1,035 − 1.900.000 | $748.179,84 | **$26.693.228,72** |
+
+- BIGG noviembre se facturó a **ÑAKO S.R.L.** (otro CUIT de BIGG, de Ñaco), no a HEKTOR — pedido de Mateo.
+- Cat D (tope $30.628.651,43): margen **$3.935.422,71**. Picnic diciembre U$S 2.500 entra en D sólo con el blue < ~$1.574.
+
+---
+
+## Situación al 19/11/2026
+
+Límites de la tabla **vigente desde 1/08/2026** (la "Situación al 15/10" de abajo usaba el tope viejo de C).
+"Dólar billete" en el contrato de Picnic = **blue de El Cronista**, venta al cierre del día hábil anterior.
+
+| Comp | Fecha | Receptor | Importe | Acumulado 2026 |
+|---|---|---|---|---|
+| Facturado al 15/10 | | | | $19.581.421,02 |
+| 0003-00000010 | 19/11 | PICNIC — cuota 3 a $1.580 (BNA, **mal**) | $5.530.000,00 | $25.111.421,02 |
+| 0003-00000011 | 19/11 | HEKTOR / BIGG octubre: (572.104,21 + 1.900.000) × 1,035 − 1.900.000 | $658.627,86 | $25.770.048,88 |
+| NC 0003-00000001 | 19/11 | PICNIC — anula la 0003-00000010 | −$5.530.000,00 | $20.240.048,88 |
+| 0003-00000012 | 19/11 | PICNIC — cuota 3: U$S 3.500 × $1.630 (blue cierre 18/11) | $5.705.000,00 | **$25.945.048,88** |
+
+Confirmado con `getBillingSummary` (pto 3 neto $18.169.670,64 + pto 2 $7.775.378,24).
+
+- Pasa el tope de **Cat C** ($24.670.494,31) → **Cat D** (tope $30.628.651,43, margen $4.683.602,55).
+- **Diciembre:** BIGG noviembre ≈ $748.180 deja $3.935.423 de margen en D → Picnic U$S 2.500 entra en D sólo con
+  el blue por debajo de ~$1.574. Con el blue a ~$1.640 son ~$4.100.000 → el año cierra en ~$30,79M = **Cat E**
+  ($36.028.231,33).
+- Cuota mensual: C $66.020 · D $84.613 · E $119.811. La recategorización de enero 2027 toma ene–dic 2026.
+
+---
+
 ## Situación al 15/10/2026
 
 | | |

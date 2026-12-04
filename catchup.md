@@ -1,5 +1,65 @@
 # Marco Polo — Catchup
 
+## 2026-12-04 — Factura C 0003-00000013 a ÑAKO S.R.L. (BIGG noviembre)
+
+**Source:** Claude Code — Macbook Pro
+**Tiempo:** 13:35 → 14:22 (48 min)
+
+Con el OK de Mateo: BIGG noviembre a **otro CUIT de BIGG**, ÑAKO S.R.L. (30-71702830-5, RI, Carlos Pellegrini
+1175 4° D; constancia que pasó Mateo). **$748.179,84** = (658.627,86 + 1.900.000) × 1,035 − 1.900.000; total del
+mes $2.648.179,84. Pto 3, Servicios, período 01/11–30/11, vto. 04/12 — CAE `86496144609590` (vence 14/12).
+PDF en `arca/facturas/Marco-Polo-Factura-BIGG-NAKO-0003-00000013.pdf`. ⚠️ La tipografía del PDF no tiene la "Ñ":
+el recuadro dice "NAKO S.R.L." (en ARCA y en la capa de texto está bien, ÑAKO).
+
+Mail desde m@ a pagos@bigg.fit, "FC Mateo Noviembre", "esta vez a nombre de Ñako. Total $2.648.179,84", texto
+plano (sin la firma con imagen de los anteriores: `mail-mp.py` no manda HTML). Guardado en `INBOX.Sent Items`.
+Ledger: `arca/monotributo-2026.md` "Situación al 04/12" — 2026 neto **$26.693.228,72**, Cat D, margen $3,94M.
+
+## 2026-11-19 — Facturas: Picnic cuota 3 (reemitida al blue) + BIGG octubre
+
+**Source:** Claude Code — Macbook Pro
+**Tiempo:** 15:43 → 15:50 (7 min)
+
+Con el OK de Mateo, las dos desde su CUIT, pto 3, Servicios, vto. de pago 19/11:
+- **0003-00000011** a HEKTOR S.R.L. (BIGG octubre) por **$658.627,86** — CAE `86473519321522`.
+  (572.104,21 + 1.900.000) × 1,035 − 1.900.000. Período 01/10–31/10, "Servicios de desarrollo — BIGG".
+- **0003-00000010** a PICNIC BTL S.A. por $5.530.000 (U$S 3.500 × **$1.580**) — CAE `86473519298840`.
+  **Mal:** se tomó el "Dólar BNA" de El Cronista. Para Mateo "dólar billete" = **blue**. Anulada con la
+  **NC C 0003-00000001** por $5.530.000 — CAE `86473519992209`, `CbtesAsoc` → FC 3/10 del 19/11.
+- **0003-00000012** a PICNIC BTL S.A. por **$5.705.000** (U$S 3.500 × **$1.630**, blue de El Cronista,
+  venta al cierre del 18/11 = "Valor anterior" en `cronista.com/MercadosOnline/moneda.html?id=ARSB`; hoy
+  venta $1.640) — CAE `86473520020694`. Período 01/11–30/11, "Desarrollo Plataforma Picnic — cuota 3 de 7".
+
+PDFs en `arca/facturas/` (la 10 renombrada `-ANULADA`). 2026 neto: **$25.945.048,88** → Cat D
+(margen $4,68M). Diciembre: con BIGG nov ≈ $748K, Picnic U$S 2.500 entra en D sólo con el blue < ~$1.574;
+a ~$1.640 el año cierra en ~$30,79M = **Cat E**. Ledger en `arca/monotributo-2026.md` ("Situación al 19/11").
+
+**Código** (`api/chat.ts`, sin commit ni deploy): `createInvoice` acepta `tipo` 12/13 + `cbteAsoc`
+{tipo, ptoVta, nro, fecha} para notas de débito/crédito C (el PDF de `/api/factura` ya toma `tipoNombre`);
+`getBillingSummary` **restaba mal**: sumaba las NC como facturado — ahora restan (verificado: pto 3 neto
+$18.169.670,64). Control: `npx tsx scripts/arca-cli.ts '{"action":"getBillingSummary","ptoVta":3}'` tiene
+que dar el neto (FC − NC). Memoria nueva: `feedback_dolar_billete_es_blue`.
+
+**Mails enviados** con el OK de Mateo desde m@marcopolo.agency (guardados en `INBOX.Sent Items`):
+- BIGG: a pagos@bigg.fit, "FC Mateo Octubre", "Total $2.558.627,86", firma HTML + `Firma.png` copiadas del
+  enviado de septiembre, PDF 0003-00000011.
+- Picnic: a proveedores@jobbtl.com cc pbellone@jobbtl.com, "Factura noviembre — Plataforma Picnic", sólo la
+  FC 0003-00000012 — **sin la NC** (decisión de Mateo). Si el contador de Job pregunta por la 10 y la NC que ven
+  en ARCA, la que vale es la 12.
+
+## 2026-11-19 — Monotributo: proyección con Picnic noviembre + BIGG octubre
+
+**Source:** Claude Code — Macbook Pro
+**Tiempo:** 12:16 → 12:19 (3 min)
+
+Consulta de Mateo antes de emitir. ARCA (WSFE pto 3) confirma que no salió nada después de la
+0003-00000009 (15/10): 2026 va por **$19.581.421,02**. Proyección con Picnic cuota 3 a U$S 3.500 ×
+1.580 (billete El Cronista venta del 19/11, cláusula de conversión del contrato) = $5.530.000 y BIGG
+octubre con la fórmula de siempre = $658.627,86 → **$25.770.048,88**: pasa el tope de Cat C vigente
+($24.670.494,31) y queda en **D**. Diciembre (Picnic U$S 2.500 + BIGG noviembre ≈ $748K) cierra en
+~$30,47M, a ~$160K del tope de D. Nada emitido. Tabla en `arca/monotributo-2026.md` ("Proyección al
+19/11"), que además aclara que la "Situación al 15/10" usaba el tope viejo de C.
+
 ## 2026-11-04 — M77R: propuesta navegable de ma77er.com publicada en /m77r
 
 **Source:** Claude Code — Macbook Pro
