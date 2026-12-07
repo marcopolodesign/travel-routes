@@ -10,6 +10,7 @@ const TecnoFitSprint1Mcp = lazy(() => import('./pages/TecnoFitSprint1Mcp'))
 const TecnoFitSprint1Cierre = lazy(() => import('./pages/TecnoFitSprint1Cierre'))
 const TecnoFitSprint2 = lazy(() => import('./pages/TecnoFitSprint2'))
 const TecnoFitMotorRutinas = lazy(() => import('./pages/TecnoFitMotorRutinas'))
+const TecnoFitInstructivoRutinas = lazy(() => import('./pages/TecnoFitInstructivoRutinas'))
 const Ronzio = lazy(() => import('./pages/Ronzio'))
 const GinLane = lazy(() => import('./pages/GinLane'))
 const SendaArqAds = lazy(() => import('./pages/SendaArqAds'))
@@ -123,6 +124,16 @@ export default function App() {
             whatLabel="Plan de Sprint"
           >
             <TecnoFitSprint2 />
+          </BudgetTemplate>
+        } />
+        <Route path="/budget/tecnofit-instructivo-rutinas" element={
+          <BudgetTemplate
+            title="Instructivo de rutinas — TecnoFit"
+            timeline="Diciembre 2026"
+            stack="Biblioteca · Motor · Tabata 6×40/20"
+            whatLabel="Instructivo"
+          >
+            <TecnoFitInstructivoRutinas />
           </BudgetTemplate>
         } />
         <Route path="/budget/tecnofit-motor-rutinas" element={
