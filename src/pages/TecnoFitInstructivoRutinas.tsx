@@ -88,7 +88,7 @@ export default function TecnoFitInstructivoRutinas() {
           </div>
           <div>
             <span className="text-xs uppercase tracking-wide text-black/50">Videos</span>
-            <p className="font-thunder text-2xl md:text-3xl text-black mt-1">Todos con video</p>
+            <p className="font-thunder text-2xl md:text-3xl text-black mt-1">Primero con video</p>
           </div>
           <div>
             <span className="text-xs uppercase tracking-wide text-black/50">Estación</span>
@@ -149,8 +149,9 @@ export default function TecnoFitInstructivoRutinas() {
         <div className="space-y-6">
           <p className="text-black/80 text-[15px] max-w-2xl">
             Para el plan de un socio, el coach escribe la primera sesión y el motor arma el resto
-            con el mismo criterio: cada estación en Tabata 6 × 40/20, con 3 ejercicios con video
-            elegidos según el material de ese box y sin repetir lo del día anterior.
+            con el mismo criterio: cada estación en Tabata 6 × 40/20, con 3 ejercicios elegidos
+            según el material de ese box, sin repetir lo del día anterior y con video siempre que el
+            catálogo lo tenga. Cada video nuevo que se filma suma opciones al motor.
           </p>
           <Pasos items={[
             'Rutinas → Nueva rutina → elegir el socio y la cantidad de sesiones (de 1 a 120). La fecha de vencimiento se sugiere sola según las veces por semana que entrena.',
