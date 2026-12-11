@@ -1,5 +1,27 @@
 # Marco Polo — Catchup
 
+## 2026-12-11 — Propuesta para Mujeres Conscientes (Agustina Echegoyen) en /budget
+
+**Source:** Claude Code — Macbook Pro
+**Tiempo:** 13:00 → 13:35 (36 min)
+
+Página `travels.marcopolo.agency/budget/mujeres-conscientes` (`src/pages/MujeresConscientes.tsx`), formato
+"qué hacemos / qué va a poder hacer" en tres etapas: 1) entender el negocio (dic–ene: costo por contacto,
+costo por alumna, tiempo hasta el pago, permanencia y valor); 2) sitio como puerta de entrada + app iOS/Android
+con programas on demand, prueba gratis, débito por Mercado Pago y push (lanzamiento febrero, primer programa =
+los 10 movimientos del libro); 3) crecimiento con Kontext (pilares, captación de contactos, mails, referidos,
+panel). Entra / No entra, plan por mes, próximos pasos. **Inversión: "se presenta por separado"** (Mateo:
+"después vemos el tema del pago"). Pedido de Mateo: no nombrar a BeFit como referencia.
+
+Investigación (interna, no va al cliente): MWH (USD 14,95/mes, 92K suscriptoras sobre 650K seguidores, HBS),
+competencia local (Zentirte $23.700/mes + plan 12 semanas $60.000; Dalila Yoga $40–54K; SerYoga $30K; Buda Yoga
+Club; Pilates Online Arg 77K; BeFit de Cata Guimarey 381K/104K, app sobre Uscreen). Agus: IG 51K, MC 23K, web
+WordPress + Tutor LMS, alta pide comprobante por mail, on demand casi sin uso, retiro Perú USD 2.150/2.350,
+corporativo Adidas/Chevrolet/OSDE/Vichy. Reunión del 19/11 en `~/Local/reuniones.md`.
+
+Pago en discusión: (a) 25K en 12 cuotas o (b) mixta: USD 12K fijo + 30% de lo incremental sobre la base de
+alumnas por 24 meses (membresía supuesta $100.000/mes). Verificado en prod a 1440/390, sin desborde.
+
 ## 2026-12-04 — Factura C 0003-00000013 a ÑAKO S.R.L. (BIGG noviembre)
 
 **Source:** Claude Code — Macbook Pro
