@@ -276,7 +276,7 @@ export default function MujeresConscientes() {
               <li>— Avisos en el teléfono</li>
               <li>— Organización del primer programa dentro de la app</li>
               <li>— Contenido para captar contactos, mails y referidos (etapa 3, con abono mensual)</li>
-              <li>— Panel mensual de resultados</li>
+              <li>— Panel mensual de resultados (etapa 3)</li>
             </ul>
           </div>
           <div className="border border-[var(--marco-border)] rounded-lg p-6">
