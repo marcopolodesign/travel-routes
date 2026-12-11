@@ -1,5 +1,15 @@
 # Marco Polo — Catchup
 
+## 2026-12-11 — Mujeres Conscientes: precios en la propuesta
+
+**Source:** Claude Code — Macbook Pro
+**Tiempo:** 13:35 → 13:41 (6 min)
+
+Con el OK de Mateo: etapas 1+2 (medición + sitio + Mercado Pago) U$8.000, app iOS/Android U$15.000, total
+U$23.000 financiable en cuotas; etapa 3 (crecimiento con Kontext) como abono mensual desde marzo, valor a definir
+al cierre de la etapa 1. Comparado con lo cobrado antes: sitios ASZ/María Sioli 3,5–4,5K, Gin Lane 2,65K;
+plataformas Héctor Barea 11K (20K todo), Picnic 12,5–15K, TecnoFit TVs 20–25K, Ronzio 27,5K. Verificado en prod.
+
 ## 2026-12-11 — Propuesta para Mujeres Conscientes (Agustina Echegoyen) en /budget
 
 **Source:** Claude Code — Macbook Pro
