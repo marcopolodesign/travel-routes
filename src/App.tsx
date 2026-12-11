@@ -15,6 +15,7 @@ const Ronzio = lazy(() => import('./pages/Ronzio'))
 const GinLane = lazy(() => import('./pages/GinLane'))
 const SendaArqAds = lazy(() => import('./pages/SendaArqAds'))
 const SendaAdsMes1 = lazy(() => import('./pages/SendaAdsMes1'))
+const MujeresConscientes = lazy(() => import('./pages/MujeresConscientes'))
 const BiggCampaigns = lazy(() => import('./pages/BiggCampaigns'))
 const SendaAdsPreviews = lazy(() => import('./pages/SendaAdsPreviews'))
 const TagMetaAgosto = lazy(() => import('./pages/TagMetaAgosto'))
@@ -194,6 +195,16 @@ export default function App() {
             whatLabel="Propuesta"
           >
             <BiggCampaigns />
+          </BudgetTemplate>
+        } />
+        <Route path="/budget/mujeres-conscientes" element={
+          <BudgetTemplate
+            title="Propuesta — Mujeres Conscientes"
+            timeline="3 etapas · Lanzamiento en febrero"
+            stack="Sitio · App iPhone y Android · Kontext"
+            whatLabel="Propuesta"
+          >
+            <MujeresConscientes />
           </BudgetTemplate>
         } />
         <Route path="/budget/senda-ads-mes-1" element={
