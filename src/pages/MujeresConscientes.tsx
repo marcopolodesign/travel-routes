@@ -124,8 +124,8 @@ export default function MujeresConscientes() {
             <p className="font-thunder text-2xl md:text-3xl text-black mt-1">Sitio + app</p>
           </div>
           <div>
-            <span className="text-xs uppercase tracking-wide text-black/50">Dispositivos</span>
-            <p className="font-thunder text-2xl md:text-3xl text-black mt-1">iPhone y Android</p>
+            <span className="text-xs uppercase tracking-wide text-black/50">Inversión</span>
+            <p className="font-thunder text-2xl md:text-3xl text-black mt-1">U$23.000</p>
           </div>
         </div>
       </div>
@@ -275,7 +275,7 @@ export default function MujeresConscientes() {
               <li>— Suscripción con Mercado Pago y prueba gratis</li>
               <li>— Avisos en el teléfono</li>
               <li>— Organización del primer programa dentro de la app</li>
-              <li>— Contenido para captar contactos, mails y referidos</li>
+              <li>— Contenido para captar contactos, mails y referidos (etapa 3, con abono mensual)</li>
               <li>— Panel mensual de resultados</li>
             </ul>
           </div>
@@ -293,13 +293,47 @@ export default function MujeresConscientes() {
 
       {/* Inversión */}
       <ContentBox title="Inversión" id="inversion">
-        <p>
-          La inversión y la forma de pago se presentan por separado, junto con las opciones de
-          financiación.
-        </p>
+        <div className="flex flex-col gap-6 mb-6">
+          <div>
+            <span className="text-xs uppercase tracking-wide text-black/60">
+              Etapas 1 y 2 · Medición del negocio y sitio de Mujeres Conscientes
+            </span>
+            <p className="font-thunder text-2xl md:text-3xl text-black mt-1">U$8.000</p>
+            <p className="text-sm text-black/60 mt-1">
+              Medición e informe de los números del negocio, sitio actualizado, prueba gratis y
+              suscripción con Mercado Pago.
+            </p>
+          </div>
+          <div>
+            <span className="text-xs uppercase tracking-wide text-black/60">
+              Etapa 2 · App para iPhone y Android
+            </span>
+            <p className="font-thunder text-2xl md:text-3xl text-black mt-1">U$15.000</p>
+            <p className="text-sm text-black/60 mt-1">
+              Programas on demand con progreso, clases en vivo y grabadas, avisos en el teléfono y
+              publicación en las dos tiendas.
+            </p>
+          </div>
+          <div>
+            <span className="text-xs uppercase tracking-wide text-black/60">Total del proyecto</span>
+            <p className="font-thunder text-3xl md:text-5xl text-[var(--marco-accent)] mt-1">
+              U$23.000
+            </p>
+            <p className="text-sm text-black/60 mt-1">Financiable en cuotas.</p>
+          </div>
+          <div>
+            <span className="text-xs uppercase tracking-wide text-black/60">
+              Etapa 3 · Crecimiento con Kontext
+            </span>
+            <p className="font-thunder text-2xl md:text-3xl text-black mt-1">Abono mensual</p>
+            <p className="text-sm text-black/60 mt-1">
+              Desde marzo, con el sitio y la app funcionando. El valor se define al cierre de la
+              etapa 1, con los números del negocio a la vista.
+            </p>
+          </div>
+        </div>
         <p className="text-sm text-black/60">
-          La propuesta está pensada para que la plataforma se sostenga con las suscripciones
-          nuevas que trae.
+          La inversión en pauta, si la hay, se paga directo a Meta y no está incluida.
         </p>
       </ContentBox>
 
@@ -319,7 +353,7 @@ export default function MujeresConscientes() {
           <div className="border border-[var(--marco-border)] rounded-lg p-6">
             <p className="font-thunder uppercase text-black text-lg mb-3">Marco Polo</p>
             <ul className="space-y-2 text-black/80 text-[15px]">
-              <li>— Presentar la inversión y la forma de pago</li>
+              <li>— Acordar el plan de cuotas</li>
               <li>— Instalar la medición apenas se aprueba</li>
               <li>— Proponer los pilares de contenido del primer mes</li>
             </ul>
